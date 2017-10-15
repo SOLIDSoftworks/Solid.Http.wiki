@@ -1,7 +1,7 @@
 ### Extension example
-    public static class StandardHeaderExample
+    public static class StandardHeaderExtensions
     {
-        public static SolidHttpRequest AddStandardHeader(this SolidHttpRequest request)
+        public static SolidHttpRequest WithStandardHeader(this SolidHttpRequest request)
         {
             return request.WithHeader("x-standard-header", "standard");
         }
