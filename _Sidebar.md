@@ -1,5 +1,8 @@
 * [Home](wiki)
 * [Core](wiki/SolidHttp.Core)
-  * [Initialization](wiki/SolidHttp)
-
-* [Json](wiki/SolidHttp.Extensions.Json)
+  * [Initialization](wiki/SolidHttp.Core-Initialization)
+  * [Usage](wiki/SolidHttp.Core-Usage)
+* [Extensions](wiki/Extensions)
+  * [Json](wiki/SolidHttp.Extensions.Json)
+    * [Initialization](wiki/SolidHttp.Extensions.Json-Initialization)
+    * [Usage](wiki/SolidHttp.Extensions.Json-Usage)
