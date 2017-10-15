@@ -1,4 +1,4 @@
-* [Home](wiki/SolidHttp)
+* [Home](wiki)
 * [Core](wiki/SolidHttp.Core)
   * [Initialization](wiki/SolidHttp)
 
