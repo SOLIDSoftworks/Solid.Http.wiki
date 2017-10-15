@@ -4,5 +4,5 @@
   * [Usage](wiki/SolidHttp.Core-Usage)
 * [Extensions](wiki/Extensions)
   * [Json](wiki/SolidHttp.Extensions.Json)
-    * [Initialization](wiki/SolidHttp.Extensions.Json-Initialization)
-    * [Usage](/wiki/SolidHttp.Extensions.Json-Usage)
+    * [Initialization](SolidHttp.Extensions.Json-Initialization)
+    * [Usage](SolidHttp.Extensions.Json-Usage)
