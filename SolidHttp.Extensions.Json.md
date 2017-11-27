@@ -2,8 +2,8 @@
 
 ### Install from Nuget package manager
 
-    PM> Install-Package SolidHttp.Extensions.Json
+    PM> Install-Package Solid.Http.Json
 
 ### Install from .Net CLI
 
-    > dotnet add package SolidHttp.Extensions.Json
+    > dotnet add package Solid.Http.Json
