@@ -7,7 +7,7 @@ SolidHttp is designed to work with the Startup class and IServiceCollection.
         public void ConfigureServices(IServiceCollection services)
         {
             services
-                .AddSolidHttp()
+                .AddSolidHttpCore()
                 .AddJson();
         }
     }
@@ -20,7 +20,7 @@ SolidHttp is designed to work with the Startup class and IServiceCollection.
             var settings = new JsonSerializerSettings();
             // set custom serializer settings
             services
-                .AddSolidHttp()
+                .AddSolidHttpCore()
                 .AddJson(settings);
         }
     }
