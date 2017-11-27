@@ -7,7 +7,7 @@ SolidHttp is designed to work with the Startup class and IServiceCollection.
     {
         public void ConfigureServices(IServiceCollection services)
         {
-            services.AddSolidHttp();
+            services.AddSolidHttpCore();
         }
     }
 
@@ -17,8 +17,8 @@ SolidHttp is designed to work with the Startup class and IServiceCollection.
         public void ConfigureServices(IServiceCollection services)
         {
             services
-                .AddSolidHttp()
-                .Configure(options =>
+                .AddSolidHttpCore()
+                .AddSolidHttpCoreOptions(options =>
                 {
                     options.Events.OnRequestCreated += (sender, args) =>
                     {
@@ -31,6 +31,13 @@ SolidHttp is designed to work with the Startup class and IServiceCollection.
 ### Manual initialization
     public ISolidHttpClientFactory Initialize()
     {
-        var builder = new SolidHttpClientFactoryBuilder();
-        return builder.Build();
+        return new SolidHttpCoreBuilder()
+            .AddSolidHttpCoreOptions(options =>
+            {
+                options.Events.OnRequestCreated += (sender, args) =>
+                {
+                    args.Request.WithHeader("x-default-header", "default");
+                };
+            })
+            .Build();
     }
