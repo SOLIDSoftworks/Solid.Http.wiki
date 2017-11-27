@@ -2,9 +2,9 @@
 
 ### Install from Nuget package manager
 
-    PM> Install-Package SolidHttp.Core
+    PM> Install-Package Solid.Http.Core
 
 ### Install from .Net CLI
 
-    > dotnet add package SolidHttp.Core
+    > dotnet add package Solid.Http.Core
 
