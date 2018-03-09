@@ -45,3 +45,23 @@ public ISolidHttpClientFactory Initialize()
         .Build();
 }
 ```
+### Custom HttpClientFactory
+```csharp
+public class NoCookieHttpClientFactory : IHttpClientFactory
+{
+    public HttpClient Create()
+    {
+        var handler = new HttpClientHandler() { UseCookies = false };
+        return new HttpClient(handler);
+    }
+}
+```
+```csharp
+public class Startup
+{
+    public void ConfigureServices(IServiceCollection services)
+    {
+        services.AddSolidHttpCore<NoCookieHttpClientFactory>();
+    }
+}
+```
