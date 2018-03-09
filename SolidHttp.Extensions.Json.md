@@ -1,8 +1,9 @@
 ## Installation
 
 ### Install from Nuget package manager
-
-    PM> Install-Package Solid.Http.Json
+```powershell
+PM> Install-Package Solid.Http.Json
+```
 
 ### Install from .Net CLI
 
