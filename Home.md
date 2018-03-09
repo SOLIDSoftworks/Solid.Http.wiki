@@ -11,9 +11,9 @@ The included libraries are
 ## Installation
 
 ### Install from Nuget package manager
-
-    PM> Install-Package Solid.Http
-
+```powershell
+PM> Install-Package Solid.Http
+```
 ### Install from .Net CLI
 
     > dotnet add package Solid.Http
