@@ -9,3 +9,4 @@
     * [Usage](SolidHttp.Extensions.Json-Usage)
   * [Xml](SolidHttp.Extensions.Xml)
     * [Initialization](SolidHttp.Extensions.Xml-Initialization)
+    * [Usage](SolidHttp.Extensions.Xml-Usage)
