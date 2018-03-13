@@ -8,6 +8,10 @@ The included libraries are
 * Solid.Http.Core
 * Solid.Http.Json
 
+The extensions libraries are 
+* Solid.Http.Xml
+* Solid.Http.ZipArchive
+
 ## Installation
 
 ### Install from Nuget package manager
