@@ -10,3 +10,6 @@
   * [Xml](SolidHttp.Extensions.Xml)
     * [Initialization](SolidHttp.Extensions.Xml-Initialization)
     * [Usage](SolidHttp.Extensions.Xml-Usage)
+  * [Zip](SolidHttp.Extensions.Zip)
+    * [Initialization](SolidHttp.Extensions.Zip-Initialization)
+    * [Usage](SolidHttp.Extensions.Zip-Usage)
