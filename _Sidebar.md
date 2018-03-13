@@ -3,7 +3,7 @@
   * [Initialization](SolidHttp.Core-Initialization)
   * [Usage](SolidHttp.Core-Usage)
   * [Extending](SolidHttp.Core-Extending)
-* [Core features](Core-Features)
+* Core features
   * [Json](SolidHttp.Extensions.Json)
     * [Initialization](SolidHttp.Extensions.Json-Initialization)
     * [Usage](SolidHttp.Extensions.Json-Usage)
