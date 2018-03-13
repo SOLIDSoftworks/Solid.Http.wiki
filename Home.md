@@ -10,7 +10,7 @@ The included libraries are
 
 The extensions libraries are 
 * Solid.Http.Xml
-* Solid.Http.ZipArchive
+* Solid.Http.Zip
 
 ## Installation
 
