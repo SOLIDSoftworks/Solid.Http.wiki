@@ -7,7 +7,7 @@
   * [Json](SolidHttp.Extensions.Json)
     * [Initialization](SolidHttp.Extensions.Json-Initialization)
     * [Usage](SolidHttp.Extensions.Json-Usage)
-* Core Extensions
+* Core extensions
   * [Xml](SolidHttp.Extensions.Xml)
     * [Initialization](SolidHttp.Extensions.Xml-Initialization)
     * [Usage](SolidHttp.Extensions.Xml-Usage)
