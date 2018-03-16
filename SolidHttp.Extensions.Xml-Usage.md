@@ -14,13 +14,13 @@ Getting serialized xml to objects can be done as follows
 var client = context.RequestServices.GetRequiredService<ISolidHttpClientFactory>().CreateWithBaseAddress("http://SomeBaseUri");
 var serializedObject = await client
     .GetAsync("some/path/that/returns/xml/that/can/be/serialized/to/ObjectToSerialize", cancellationToken)
-    .WithHeader("Accept", new string[] { "application/xml" })
+    .WithHeader("Accept", "application/xml")
     .As<ObjectToSerialize>();
 ```
 ```csharp
 var client = context.RequestServices.GetRequiredService<ISolidHttpClientFactory>().CreateWithBaseAddress("http://SomeBaseUri");
 var serializedObject = await client
     .GetAsync("some/path/that/returns/xml/that/can/be/serialized/to/array/of/ObjectToSerialize", cancellationToken)
-    .WithHeader("Accept", new string[] { "application/xml" })
+    .WithHeader("Accept", "application/xml")
     .AsMany<ObjectToSerialize>();
 ```
