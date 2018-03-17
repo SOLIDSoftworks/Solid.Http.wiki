@@ -9,8 +9,8 @@ The included libraries are
 * Solid.Http.Json
 
 The extensions libraries are 
-* Solid.Http.Xml
-* Solid.Http.Zip
+* Solid.Http.Extensions.Xml
+* Solid.Http.Extensions.Zip
 
 ## Installation
 
