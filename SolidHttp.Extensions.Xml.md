@@ -2,9 +2,9 @@
 
 ### Install from Nuget package manager
 ```powershell
-PM> Install-Package Solid.Http.Xml
+PM> Install-Package Solid.Http.Extensions.Xml
 ```
 
 ### Install from .Net CLI
 
-    > dotnet add package Solid.Http.Xml
+    > dotnet add package Solid.Http.Extensions.Xml
