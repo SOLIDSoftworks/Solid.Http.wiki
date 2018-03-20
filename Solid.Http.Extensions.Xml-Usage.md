@@ -11,16 +11,45 @@ var response = await client
 ## Deserializing xml response content
 Getting serialized xml to objects can be done as follows
 ```csharp
-var client = context.RequestServices.GetRequiredService<ISolidHttpClientFactory>().CreateWithBaseAddress("http://SomeBaseUri");
-var serializedObject = await client
-    .GetAsync("some/path/that/returns/xml/that/can/be/serialized/to/ObjectToSerialize", cancellationToken)
-    .WithHeader("Accept", "application/xml")
-    .As<ObjectToSerialize>();
+public class ValuesController : Controller
+{
+    private SolidHttpClient _client;
+    public ValuesController(ISolidHttpClientFactory factory)
+    {
+        _client = factory.CreateWithBaseAddress("http://mockbin.com");
+    }
+    [HttpGet]
+    public async Task GetAsync()
+    {
+        var resp = await client
+            .GetAsync("request")
+            .WithHeader("Accept", "application/xml")
+            .As<MockbinResponse>();
+        return Ok(resp);
+    }
+}
 ```
+Where the models could look something like this
 ```csharp
-var client = context.RequestServices.GetRequiredService<ISolidHttpClientFactory>().CreateWithBaseAddress("http://SomeBaseUri");
-var serializedObject = await client
-    .GetAsync("some/path/that/returns/xml/that/can/be/serialized/to/array/of/ObjectToSerialize", cancellationToken)
-    .WithHeader("Accept", "application/xml")
-    .AsMany<ObjectToSerialize>();
+    [DataContract(Name = "headers", Namespace = "")]
+    public class MockbinHeaders
+    {
+        [DataMember(Name = "host")]
+        public string Host { get; set; }
+    }
+
+    [DataContract(Name = "response", Namespace = "")]
+    public class MockbinResponse
+    {
+        [DataMember(Name = "startedDateTime", Order = 1)]
+        private DateTime Started { get; set; }
+        [DataMember(Name = "clientIPAddress", Order = 2)]
+        public string ClientIPAddress { get; set; }
+        [DataMember(Name = "method", Order = 3)]
+        public string Method { get; set; }
+        [DataMember(Name = "url", Order = 4)]
+        public string Url { get; set; }
+        [DataMember(Name = "headers", Order = 5)]
+        public MockbinHeaders Headers { get; set; }
+    }
 ```
