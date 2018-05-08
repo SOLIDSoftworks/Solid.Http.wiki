@@ -9,7 +9,22 @@ public class Startup
     {
         services
             .AddSolidHttpCore()
-            .AddZip(ZipArchiveMode.Update);
+            .AddZip();
+    }
+}
+```
+```csharp
+public class Startup
+{
+    public void ConfigureServices(IServiceCollection services)
+    {
+        services
+            .AddSolidHttpCore()
+            .AddZip(
+                ZipArchiveMode.Update,
+                "binary/octet-stream",
+                "application/octet-stream"
+            );
     }
 }
 ```
@@ -22,7 +37,22 @@ public class Startup
     {
         services
             .AddSolidHttp()
-            .AddZip(ZipArchiveMode.Update);
+            .AddZip();
+    }
+}
+```
+```csharp
+public class Startup
+{
+    public void ConfigureServices(IServiceCollection services)
+    {
+        services
+            .AddSolidHttp()
+            .AddZip(
+                ZipArchiveMode.Update,
+                "binary/octet-stream",
+                "application/octet-stream"                
+            );
     }
 }
 ```
