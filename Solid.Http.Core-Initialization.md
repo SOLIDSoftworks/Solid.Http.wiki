@@ -19,49 +19,13 @@ public class Startup
     public void ConfigureServices(IServiceCollection services)
     {
         services
-            .AddSolidHttpCore()
-            .AddSolidHttpCoreOptions(options =>
+            .AddSolidHttpCore(builder =>
             {
-                options.Events.OnRequestCreated += (sender, args) =>
+                builder.OnRequestCreated((provider, request) =>
                 {
-                    args.Request.WithHeader("x-default-header", "default");
+                    request.WithHeader("x-default-header", "default");
                 };
             });
-    }
-}
-```
-### Manual initialization
-```csharp
-public ISolidHttpClientFactory Initialize()
-{
-    return new SolidHttpCoreBuilder()
-        .AddSolidHttpCoreOptions(options =>
-        {
-            options.Events.OnRequestCreated += (sender, args) =>
-            {
-                args.Request.WithHeader("x-default-header", "default");
-            };
-        })
-        .Build();
-}
-```
-### Custom HttpClientFactory
-```csharp
-public class NoCookieHttpClientFactory : IHttpClientFactory
-{
-    public HttpClient Create()
-    {
-        var handler = new HttpClientHandler() { UseCookies = false };
-        return new HttpClient(handler);
-    }
-}
-```
-```csharp
-public class Startup
-{
-    public void ConfigureServices(IServiceCollection services)
-    {
-        services.AddSolidHttpCore<NoCookieHttpClientFactory>();
     }
 }
 ```
