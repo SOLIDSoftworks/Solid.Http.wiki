@@ -7,9 +7,7 @@ public class Startup
 {
     public void ConfigureServices(IServiceCollection services)
     {
-        services
-            .AddSolidHttpCore()
-            .AddXml();
+        services.AddSolidHttpCore(builder => builder.AddXml());
     }
 }
 ```
@@ -22,9 +20,7 @@ public class Startup
     {
         var settings = new DataContractSerializerSettings();
         // set custom serializer settings
-        services
-            .AddSolidHttpCore()
-            .AddXml(settings);
+        services.AddSolidHttpCore(builder => builder.AddXml(settings));
     }
 }
 ```
@@ -35,9 +31,7 @@ public class Startup
 {
     public void ConfigureServices(IServiceCollection services)
     {
-        services
-            .AddSolidHttp()
-            .AddXml();
+        services.AddSolidHttp(builder => builder.AddXml());
     }
 }
 ```
@@ -50,9 +44,7 @@ public class Startup
     {
         var settings = new DataContractSerializerSettings();
         // set custom serializer settings
-        services
-            .AddSolidHttp()
-            .AddXml(settings);
+        services.AddSolidHttp(builder => builder.AddXml(settings));
     }
 }
 ```
