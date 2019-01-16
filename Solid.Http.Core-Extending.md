@@ -16,4 +16,4 @@ public static class StandardHeaderExtensions
     }
 }
 ```
-```ISolidHttpRequest``` is not the only useful thing to extend. SolidHttp.Core has [multiple extensions classes](https://github.com/SOLIDSoftworks/Solid.Http/tree/master/Solid.Http.Core/Extensions/Request) where you can get some ideas on how to to create your own by looking them over.
+```ISolidHttpRequest``` is not the only useful thing to extend. Solid.Http.Core has [multiple extensions classes](https://github.com/SOLIDSoftworks/Solid.Http/tree/master/Solid.Http.Core/Extensions/Request) where you can get some ideas on how to to create your own by looking them over.
