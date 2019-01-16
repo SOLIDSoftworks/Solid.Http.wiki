@@ -3,11 +3,11 @@
   * [Initialization](Solid.Http.Core-Initialization)
   * [Usage](Solid.Http.Core-Usage)
   * [Extending](Solid.Http.Core-Extending)
-* Core features
+* [Features package](Solid.Http)
   * [Json](Solid.Http.Json)
     * [Initialization](Solid.Http.Json-Initialization)
     * [Usage](Solid.Http.Json-Usage)
-* Core extensions
+* Extensions
   * [Xml](Solid.Http.Extensions.Xml)
     * [Initialization](Solid.Http.Extensions.Xml-Initialization)
     * [Usage](Solid.Http.Extensions.Xml-Usage)
