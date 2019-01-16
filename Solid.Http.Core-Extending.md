@@ -5,15 +5,15 @@ Here are some examples on how to extend ```SolidHttpRequest```. The first adds a
 ```csharp
 public static class StandardHeaderExtensions
 {
-    public static SolidHttpRequest WithStandardHeader(this SolidHttpRequest request)
+    public static ISolidHttpRequest WithProprietaryHeader(this ISolidHttpRequest request)
     {
-        return request.WithHeader("x-standard-header", "standard");
+        return request.WithHeader("x-proprietary-header", "I am proprietary");
     }
 
-    public static SolidHttpRequest WithBearerToken(this SolidHttpRequest request, string token)
+    public static ISolidHttpRequest WithBearerToken(this ISolidHttpRequest request, string token)
     {
         return request.WithHeader("Authorization", $"Bearer {token}");
     }
 }
 ```
-```SolidHttpRequest``` is not the only usefull class to extend. SolidHttp.Core has grouped it's extensions into five logical components and you can see how they are setup [here](https://github.com/SOLIDSoftworks/Solid.Http/tree/master/Solid.Http.Core/Extensions/Request) and get some ideas on how to to create your own by looking them over.
+```ISolidHttpRequest``` is not the only useful thing to extend. SolidHttp.Core has grouped it's extensions into five logical components and you can see how they are setup [here](https://github.com/SOLIDSoftworks/Solid.Http/tree/master/Solid.Http.Core/Extensions/Request) and get some ideas on how to to create your own by looking them over.
