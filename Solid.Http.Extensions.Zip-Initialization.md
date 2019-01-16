@@ -7,9 +7,7 @@ public class Startup
 {
     public void ConfigureServices(IServiceCollection services)
     {
-        services
-            .AddSolidHttpCore()
-            .AddZip();
+        services.AddSolidHttpCore(builder => builder.AddZip());
     }
 }
 ```
@@ -18,13 +16,8 @@ public class Startup
 {
     public void ConfigureServices(IServiceCollection services)
     {
-        services
-            .AddSolidHttpCore()
-            .AddZip(
-                ZipArchiveMode.Update,
-                "binary/octet-stream",
-                "application/octet-stream"
-            );
+        services.AddSolidHttpCore(builder => 
+            builder.AddZip(ZipArchiveMode.Update, "binary/octet-stream", "application/octet-stream"));
     }
 }
 ```
@@ -35,9 +28,7 @@ public class Startup
 {
     public void ConfigureServices(IServiceCollection services)
     {
-        services
-            .AddSolidHttp()
-            .AddZip();
+        services.AddSolidHttpCore(builder => builder.AddZip());
     }
 }
 ```
@@ -46,13 +37,8 @@ public class Startup
 {
     public void ConfigureServices(IServiceCollection services)
     {
-        services
-            .AddSolidHttp()
-            .AddZip(
-                ZipArchiveMode.Update,
-                "binary/octet-stream",
-                "application/octet-stream"                
-            );
+        services.AddSolidHttp(builder => 
+            builder.AddZip(ZipArchiveMode.Update, "binary/octet-stream", "application/octet-stream"));
     }
 }
 ```
