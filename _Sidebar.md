@@ -3,6 +3,7 @@
   * [Initialization](Solid.Http.Core-Initialization)
   * [Usage](Solid.Http.Core-Usage)
   * [Extending](Solid.Http.Core-Extending)
+  * [IHttpClientFactory](Microsoft.Extensions.Http-Integration)
 * [Features package](Solid.Http)
   * [Json](Solid.Http.Json)
     * [Initialization](Solid.Http.Json-Initialization)
