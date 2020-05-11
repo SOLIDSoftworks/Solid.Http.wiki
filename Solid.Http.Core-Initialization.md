@@ -19,13 +19,10 @@ public class Startup
     public void ConfigureServices(IServiceCollection services)
     {
         services
-            .AddSolidHttpCore(builder =>
+            .AddSolidHttpCore(builder => builder.Configure(options => options.OnRequestCreated((provider, request) =>
             {
-                builder.OnRequestCreated((provider, request) =>
-                {
-                    request.WithHeader("x-default-header", "default");
-                };
-            });
+                request.WithHeader("x-default-header", "default");            
+            }));
     }
 }
 ```
